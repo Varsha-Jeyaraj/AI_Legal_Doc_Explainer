@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+
+# IDE and editor folders
+.vscode/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# User-specific history or session files
+.history/
+
+# Temporary files created by the app
+temp_*.pdf 
